@@ -27,4 +27,4 @@ the submitted tree) and writes `entry.png` (1024x1024, under 1 MiB).
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261203).</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=amh8a5ch&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
